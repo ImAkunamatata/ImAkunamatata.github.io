@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГРАДЪ FM — Радио комьюнити</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-stars"></div>
+
+  <div class="app-shell">
+    <!-- ЛЕВЫЙ САЙДБАР -->
+    <aside class="sidebar">
+      <div class="sidebar-logo-wrap" onclick="navigate('home')">
+        <div id="logo-main" class="logo-placeholder logo-main-box" style="justify-content:flex-start; gap:10px;">
+          <svg viewBox="0 0 640 300" style="height:32px; width:auto; flex-shrink:0;" fill="none">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M320 42 L333 128 L368 106 L345 141 L410 150 L345 159 L368 194 L333 172 L320 258 L307 172 L272 194 L295 159 L230 150 L295 141 L272 106 L307 128 Z M320 137 A13 13 0 1 0 320 163 A13 13 0 1 0 320 137 Z" fill="#FFD55A"/>
+            <path d="M298 40 C235 55, 200 105, 200 150 C200 195, 235 245, 298 260 C252 240, 222 198, 222 150 C222 102, 252 60, 298 40 Z" fill="#FFD55A"/>
+            <path d="M342 40 C405 55, 440 105, 440 150 C440 195, 405 245, 342 260 C388 240, 418 198, 418 150 C418 102, 388 60, 342 40 Z" fill="#FFD55A"/>
+            <polygon points="105,15 212,92 203,108 156,88" fill="#FFD55A"/>
+            <polygon points="22,60 198,125 194,143 92,122 45,92" fill="#FFD55A"/>
+            <polygon points="52,158 195,154 202,172 108,186 78,176" fill="#FFD55A"/>
+            <polygon points="108,225 212,184 224,200 154,230" fill="#FFD55A"/>
+            <polygon points="164,282 232,212 246,222 222,258" fill="#FFD55A"/>
+            <polygon points="535,15 428,92 437,108 484,88" fill="#FFD55A"/>
+            <polygon points="618,60 442,125 446,143 548,122 595,92" fill="#FFD55A"/>
+            <polygon points="588,158 445,154 438,172 532,186 562,176" fill="#FFD55A"/>
+            <polygon points="532,225 428,184 416,200 486,230" fill="#FFD55A"/>
+            <polygon points="476,282 408,212 394,222 418,258" fill="#FFD55A"/>
+          </svg>
+          <span style="font-weight:900; font-size:1.15rem; letter-spacing:0.8px; color:#ffffff;">ГРАДЪ FM</span>
+        </div>
+      </div>
+
+      <nav class="nav-group">
+        <button class="nav-item active" data-page="home">
+          <span id="ico-home"></span>
+          <span>Главная</span>
+        </button>
+        <button class="nav-item" data-page="search">
+          <span id="ico-search"></span>
+          <span>Поиск треков</span>
+        </button>
+      </nav>
+
+      <div class="nav-section-title">РАЗДЕЛЫ</div>
+      <nav class="nav-group">
+        <button class="nav-item" data-page="new">
+          <span id="ico-new"></span>
+          <span>Новинки</span>
+        </button>
+        <button class="nav-item" data-page="podcasts">
+          <span id="ico-podcasts"></span>
+          <span>Подкасты</span>
+        </button>
+        <button class="nav-item" data-page="history">
+          <span id="ico-history"></span>
+          <span>История эфира</span>
+        </button>
+      </nav>
+
+      <div class="ny-widget">
+        <div class="ny-label">
+          <span id="ico-sun"></span>
+          <span>ДО НОВОГО ГОДА</span>
+        </div>
+        <div class="ny-timer" id="nyTimer">--д --ч --м --с</div>
+      </div>
+    </aside>
+
+    <!-- ОСНОВНАЯ ПРАВАЯ ЧАСТЬ -->
+    <div class="main-column">
+      <main class="content-container" id="pageContainer"></main>
+
+      <!-- ФУТЕР -->
+      <footer class="site-footer">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div id="logo-footer" class="logo-placeholder logo-footer-box" style="justify-content:flex-start; gap:8px;">
+              <svg viewBox="0 0 640 300" style="height:24px; width:auto;" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M320 42 L333 128 L368 106 L345 141 L410 150 L345 159 L368 194 L333 172 L320 258 L307 172 L272 194 L295 159 L230 150 L295 141 L272 106 L307 128 Z M320 137 A13 13 0 1 0 320 163 A13 13 0 1 0 320 137 Z" fill="#a1a1aa"/>
+                <path d="M298 40 C235 55, 200 105, 200 150 C200 195, 235 245, 298 260 C252 240, 222 198, 222 150 C222 102, 252 60, 298 40 Z" fill="#a1a1aa"/>
+                <path d="M342 40 C405 55, 440 105, 440 150 C440 195, 405 245, 342 260 C388 240, 418 198, 418 150 C418 102, 388 60, 342 40 Z" fill="#a1a1aa"/>
+                <polygon points="105,15 212,92 203,108 156,88" fill="#a1a1aa"/>
+                <polygon points="22,60 198,125 194,143 92,122 45,92" fill="#a1a1aa"/>
+                <polygon points="52,158 195,154 202,172 108,186 78,176" fill="#a1a1aa"/>
+                <polygon points="108,225 212,184 224,200 154,230" fill="#a1a1aa"/>
+                <polygon points="164,282 232,212 246,222 222,258" fill="#a1a1aa"/>
+                <polygon points="535,15 428,92 437,108 484,88" fill="#a1a1aa"/>
+                <polygon points="618,60 442,125 446,143 548,122 595,92" fill="#a1a1aa"/>
+                <polygon points="588,158 445,154 438,172 532,186 562,176" fill="#a1a1aa"/>
+                <polygon points="532,225 428,184 416,200 486,230" fill="#a1a1aa"/>
+                <polygon points="476,282 408,212 394,222 418,258" fill="#a1a1aa"/>
+              </svg>
+              <span style="font-weight:800; font-size:0.95rem; color:#a1a1aa; letter-spacing:0.6px;">ГРАДЪ FM</span>
+            </div>
+            <p class="footer-disclaimer">
+              Сайт позволяет прослушать онлайн-канал в ознакомительных целях. Все права на музыкальный контент принадлежат их правообладателям.
+            </p>
+            <p class="footer-copy">© 2021–2026 ГРАДЪ FM</p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Навигация</h4>
+            <a href="#" onclick="event.preventDefault(); navigate('podcasts')">Подкасты</a>
+            <a href="#" onclick="event.preventDefault(); navigate('history')">История эфира</a>
+            <a href="#" onclick="event.preventDefault(); navigate('about')">О проекте</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Мы в сети & Поддержка</h4>
+            <div class="social-row">
+              <a href="https://t.me/imakunamatata" target="_blank" class="social-circle" title="Telegram" id="footer-tg-ico"></a>
+              <a href="#" onclick="event.preventDefault(); navigate('about')" class="social-circle" title="О проекте и поддержка" id="footer-heart-ico"></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- НИЖНИЙ ФИКСИРОВАННЫЙ ПЛЕЕР -->
+  <div class="bottom-player">
+    <div class="player-left">
+      <div class="player-cover-wrap" id="playerCoverBox"></div>
+      <div class="player-track-meta">
+        <div class="player-live-tag" id="playerStatusTag"><span class="live-red-dot"></span> В ЭФИРЕ</div>
+        <div class="player-title" id="playerTitle">Shine</div>
+        <div class="player-artist" id="playerArtist">HUGEL/DAVID GUETTA/FRENCH MONTANA/AIDAN MARTIN</div>
+      </div>
+    </div>
+
+    <div class="player-center">
+      <button class="player-play-btn" id="playerPlayBtn" aria-label="Play/Pause">
+        <span id="playIconWrap"></span>
+      </button>
+    </div>
+
+    <div class="player-right">
+      <span id="volIconWrap"></span>
+      <input type="range" id="volumeSlider" min="0" max="1" step="0.02" value="0.8">
+    </div>
+  </div>
+
+  <audio id="audioEl" preload="metadata"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
