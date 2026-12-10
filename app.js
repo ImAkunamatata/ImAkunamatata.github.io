@@ -1212,12 +1212,50 @@ function clearStreamRetry() {
 
 function resolveMediaUrl(url) {
   if (!url) return "";
-  if (url.startsWith("http")) return url;
+  if (url.startsWith("http")) return encodeURI(url);
   const clean = url.startsWith("/") ? url.slice(1) : url;
-  return HAS_BACKEND && clean.startsWith("api/") ? `${API_BASE}/${clean}` : clean;
+  const resolved = HAS_BACKEND && clean.startsWith("api/") ? `${API_BASE}/${clean}` : clean;
+  return encodeURI(resolved);
 }
 
-function startMainTrack(track) {
+function computeLiveOffsetSec(track) {
+  if (!track) return 0;
+  const nowMs = getSyncedNowMs();
+  const trackStartMs = Number(track.trackStartedAt || track.startedAt || 0);
+  if (!trackStartMs) return 0;
+  const elapsedSec = Math.floor((nowMs - trackStartMs) / 1000);
+  if (elapsedSec <= 0) return 0;
+  const durSec = Number(track.durationSec) || 0;
+  if (durSec > 10) {
+    return Math.min(elapsedSec, Math.max(0, durSec - 5));
+  }
+  return elapsedSec;
+}
+
+function seekToOffsetWhenReady(el, offsetSec) {
+  if (!offsetSec || offsetSec <= 0) return;
+  const applySeek = () => {
+    try {
+      const maxDur = Number.isFinite(el.duration) && el.duration > 0 ? el.duration - 2 : offsetSec;
+      const targetTime = Math.max(0, Math.min(offsetSec, Math.max(0, maxDur)));
+      if (targetTime > 0 && Math.abs((el.currentTime || 0) - targetTime) > 1.5) {
+        el.currentTime = targetTime;
+      }
+    } catch (_) {}
+  };
+
+  if (el.readyState >= 1) {
+    applySeek();
+  } else {
+    const onMeta = () => {
+      el.removeEventListener("loadedmetadata", onMeta);
+      applySeek();
+    };
+    el.addEventListener("loadedmetadata", onMeta);
+  }
+}
+
+function startMainTrack(track, resumeFromLiveOffset = false) {
   clearJingleTimers();
   clearStreamRetry();
   state.playingJingle = false;
@@ -1227,12 +1265,21 @@ function startMainTrack(track) {
   const fullUrl = resolveMediaUrl(rawStream);
   const isLiveEndpoint = fullUrl.includes("/api/stream");
   const targetVol = getTargetVolume();
+  const offsetSec = (!HAS_BACKEND && resumeFromLiveOffset && state.isLiveStream)
+    ? computeLiveOffsetSec(track)
+    : 0;
 
   if (fullUrl) {
     audio.volume = 0.05;
     audio.src = isLiveEndpoint ? `${fullUrl}${fullUrl.includes("?") ? "&" : "?"}t=${Date.now()}` : fullUrl;
+    if (offsetSec > 0) {
+      seekToOffsetWhenReady(audio, offsetSec);
+    }
     audio.play()
       .then(() => {
+        if (offsetSec > 0) {
+          seekToOffsetWhenReady(audio, offsetSec);
+        }
         fadeAudioTo(audio, targetVol, CROSSFADE_MS);
       })
       .catch(() => {
@@ -1256,7 +1303,7 @@ function playOneJingleThenTrack(track) {
   const targetVol = getTargetVolume();
 
   if (!jingleUrl) {
-    startMainTrack(track);
+    startMainTrack(track, false);
     return;
   }
 
@@ -1269,7 +1316,7 @@ function playOneJingleThenTrack(track) {
     done = true;
     clearJingleTimers();
     if (state.isPlaying) {
-      startMainTrack(track);
+      startMainTrack(track, false);
     } else {
       jingleAudio.pause();
     }
@@ -1321,7 +1368,7 @@ function applyChannelSlot(channelId, slot, playJingleBetweenTracks = false) {
       } else {
         fadeAudioTo(audio, 0, 400, () => {
           if (state.isPlaying && state.isLiveStream && state.activeChannelId === channelId) {
-            startMainTrack(normalizedSlot);
+            startMainTrack(normalizedSlot, false);
           }
         });
       }
@@ -1579,7 +1626,7 @@ function playTrack(track) {
   state.isPlaying = true;
   fadeAudioTo(audio, 0, 350, () => {
     if (state.isPlaying && !state.isLiveStream) {
-      startMainTrack(track);
+      startMainTrack(track, false);
     }
   });
   if (state.page === "home") renderPage();
@@ -1608,10 +1655,10 @@ function togglePlayPause() {
         ...slot,
         artist: `${slot.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
       };
-      startMainTrack(slot);
+      startMainTrack(slot, true);
     }
   } else {
-    startMainTrack(state.currentTrack);
+    startMainTrack(state.currentTrack, false);
   }
   updatePlayerUI();
 }
@@ -2045,7 +2092,7 @@ async function selectChannel(id) {
     artist: `${slot.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
   };
 
-  startMainTrack(slot);
+  startMainTrack(slot, true);
   renderPage();
 
   if (HAS_BACKEND) {
@@ -2121,7 +2168,7 @@ audio.addEventListener("error", () => {
       clearStreamRetry();
       streamRetryTimer = setTimeout(() => {
         if (state.isPlaying && state.isLiveStream && state.activeChannelId) {
-          startMainTrack(liveByChannel[state.activeChannelId] || state.currentTrack);
+          startMainTrack(liveByChannel[state.activeChannelId] || state.currentTrack, false);
         }
       }, 800);
     }
