@@ -1290,6 +1290,7 @@ function seekToOffsetWhenReady(el, offsetSec) {
 function startMainTrack(track, resumeFromLiveOffset = false) {
   clearJingleTimers();
   clearStreamRetry();
+  stopFade();
   state.playingJingle = false;
   jingleAudio.pause();
 
@@ -1301,9 +1302,11 @@ function startMainTrack(track, resumeFromLiveOffset = false) {
     ? computeLiveOffsetSec(track)
     : 0;
 
+  audio.muted = false;
+  audio.volume = targetVol;
+
   if (fullUrl) {
     audio.pause();
-    audio.volume = targetVol;
     audio.src = isLiveEndpoint ? `${fullUrl}${fullUrl.includes("?") ? "&" : "?"}t=${Date.now()}` : fullUrl;
     audio.load();
     if (offsetSec > 0) {
@@ -1312,10 +1315,22 @@ function startMainTrack(track, resumeFromLiveOffset = false) {
     const p = audio.play();
     if (p && typeof p.then === "function") {
       p.then(() => {
+        audio.muted = false;
+        audio.volume = getTargetVolume() || 0.7;
         if (offsetSec > 0) {
           seekToOffsetWhenReady(audio, offsetSec);
         }
-      }).catch(() => {});
+      }).catch((err) => {
+        // If /api/stream returned an error (e.g., missing file on Render), fallback to direct track url if available
+        if (isLiveEndpoint && track?.url) {
+          const directUrl = resolveMediaUrl(track.url);
+          if (directUrl && directUrl !== audio.src) {
+            audio.src = directUrl;
+            audio.load();
+            audio.play().catch(() => {});
+          }
+        }
+      });
     }
   } else {
     audio.pause();
@@ -1327,12 +1342,14 @@ function startMainTrack(track, resumeFromLiveOffset = false) {
 function playOneJingleThenTrack(track) {
   clearJingleTimers();
   clearStreamRetry();
+  stopFade();
+  audio.pause();
   jingleAudio.pause();
 
   const jingleUrl = resolveMediaUrl(
     track?.jingle?.url || JINGLE_URLS[Math.floor(Math.random() * JINGLE_URLS.length)]
   );
-  const targetVol = getTargetVolume();
+  const targetVol = getTargetVolume() || 0.7;
 
   if (!jingleUrl) {
     startMainTrack(track, false);
@@ -1347,18 +1364,27 @@ function playOneJingleThenTrack(track) {
     if (done) return;
     done = true;
     clearJingleTimers();
+    jingleAudio.pause();
+    state.playingJingle = false;
     if (state.isPlaying) {
       startMainTrack(track, false);
-    } else {
-      jingleAudio.pause();
     }
   };
 
-  jingleAudio.volume = targetVol || 0.7;
+  jingleAudio.muted = false;
+  jingleAudio.volume = targetVol;
   jingleAudio.src = jingleUrl;
+  jingleAudio.onloadedmetadata = () => {
+    const durMs = Number.isFinite(jingleAudio.duration) && jingleAudio.duration > 0
+      ? Math.ceil(jingleAudio.duration * 1000) + 1200
+      : 12000;
+    if (jingleFallbackTimer) clearTimeout(jingleFallbackTimer);
+    jingleFallbackTimer = setTimeout(finishJingle, durMs);
+  };
   jingleAudio.onended = finishJingle;
   jingleAudio.onerror = finishJingle;
-  jingleFallbackTimer = setTimeout(finishJingle, 4500);
+  // Generous safety fallback only if audio never loads/ends
+  jingleFallbackTimer = setTimeout(finishJingle, 15000);
 
   const playPromise = jingleAudio.play();
   if (playPromise && typeof playPromise.catch === "function") {
@@ -1391,17 +1417,9 @@ function applyChannelSlot(channelId, slot, playJingleBetweenTracks = false) {
 
     if (state.isPlaying) {
       if (playJingleBetweenTracks) {
-        fadeAudioTo(audio, 0, 400, () => {
-          if (state.isPlaying && state.isLiveStream && state.activeChannelId === channelId) {
-            playOneJingleThenTrack(normalizedSlot);
-          }
-        });
+        playOneJingleThenTrack(normalizedSlot);
       } else {
-        fadeAudioTo(audio, 0, 400, () => {
-          if (state.isPlaying && state.isLiveStream && state.activeChannelId === channelId) {
-            startMainTrack(normalizedSlot, false);
-          }
-        });
+        startMainTrack(normalizedSlot, false);
       }
     } else {
       updatePlayerUI();
@@ -1573,11 +1591,7 @@ async function adminSkipChannel(channelId) {
               ...tagged,
               artist: `${tagged.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
             };
-            fadeAudioTo(audio, 0, 400, () => {
-              if (state.isPlaying && state.isLiveStream && state.activeChannelId === channelId) {
-                playOneJingleThenTrack(tagged);
-              }
-            });
+            playOneJingleThenTrack(tagged);
           }
           renderPage();
           return;
