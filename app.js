@@ -2,8 +2,31 @@ const IS_LOCAL_HOST =
   window.location.hostname === "localhost" ||
   window.location.hostname === "127.0.0.1";
 
-const API_BASE = IS_LOCAL_HOST ? window.location.origin : "";
-const HAS_BACKEND = IS_LOCAL_HOST;
+const API_BASE = window.location.origin;
+let HAS_BACKEND = IS_LOCAL_HOST;
+const LIVE_SYNC_STORAGE_KEY = "grad_fm_live_sync_v1";
+
+function loadPersistedLiveSync() {
+  try {
+    const raw = localStorage.getItem(LIVE_SYNC_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || typeof parsed !== "object") return null;
+    return parsed;
+  } catch (_) {
+    return null;
+  }
+}
+
+function savePersistedLiveSync(payload) {
+  try {
+    localStorage.setItem(LIVE_SYNC_STORAGE_KEY, JSON.stringify({
+      updatedAt: Date.now(),
+      liveByChannel: payload.liveByChannel || liveByChannel,
+      history: payload.history || TRACKS.slice(0, 80)
+    }));
+  } catch (_) {}
+}
 
 const ADMIN_PASS_KEY = "grad_fm_admin_pass";
 const ADMIN_HASH_ROUTE = "#/admin-grad";
@@ -1088,19 +1111,28 @@ const CHANNELS = [
   { id: "grad-night", name: "Градъ Night" }
 ];
 
+const persistedSync = loadPersistedLiveSync();
 const initialNow = Date.now();
-const initialDaySlot = createSlotForChannel("grad-main", initialNow);
-const initialNightSlot = createSlotForChannel("grad-night", initialNow);
+const initialDaySlot = (persistedSync?.liveByChannel?.["grad-main"] && persistedSync.liveByChannel["grad-main"].endsAt > initialNow)
+  ? persistedSync.liveByChannel["grad-main"]
+  : createSlotForChannel("grad-main", initialNow);
+const initialNightSlot = (persistedSync?.liveByChannel?.["grad-night"] && persistedSync.liveByChannel["grad-night"].endsAt > initialNow)
+  ? persistedSync.liveByChannel["grad-night"]
+  : createSlotForChannel("grad-night", initialNow);
 
 let liveByChannel = {
   "grad-main": initialDaySlot,
   "grad-night": initialNightSlot
 };
 
-let TRACKS = [
-  ...buildInitialHistoryForChannel("grad-main", initialDaySlot),
-  ...buildInitialHistoryForChannel("grad-night", initialNightSlot)
-];
+let TRACKS = (Array.isArray(persistedSync?.history) && persistedSync.history.length)
+  ? persistedSync.history
+  : [
+      ...buildInitialHistoryForChannel("grad-main", initialDaySlot),
+      ...buildInitialHistoryForChannel("grad-night", initialNightSlot)
+    ];
+
+savePersistedLiveSync({ liveByChannel, history: TRACKS });
 
 let PODCASTS = [
   {
@@ -1390,17 +1422,10 @@ function advanceLocalSlotsIfNeeded(forceAdvanceChannelId = null) {
 }
 
 async function syncBackendState(forceApplyActiveChannel = false) {
-  if (!HAS_BACKEND) {
-    advanceLocalSlotsIfNeeded(forceApplyActiveChannel ? state.activeChannelId : null);
-    if (state.page === "home" || state.page === "history" || state.page === "new" || state.page === "podcasts" || state.page === "admin") {
-      renderPage();
-    }
-    return;
-  }
-
   try {
-    const res = await fetch(`${API_BASE}/api/state`);
+    const res = await fetch(`${API_BASE}/api/state`, { cache: "no-store" });
     if (res.ok) {
+      HAS_BACKEND = true;
       const data = await res.json();
 
       if (typeof data.serverNow === "number") {
@@ -1438,8 +1463,37 @@ async function syncBackendState(forceApplyActiveChannel = false) {
         PODCASTS[0].episodes = data.podcasts;
         localStorage.setItem("grad_fm_episodes", JSON.stringify(data.podcasts));
       }
+    } else {
+      HAS_BACKEND = false;
     }
-  } catch (_) {}
+  } catch (_) {
+    HAS_BACKEND = false;
+  }
+
+  if (!HAS_BACKEND) {
+    const syncedFromStorage = loadPersistedLiveSync();
+    if (syncedFromStorage?.liveByChannel) {
+      for (const chId of ["grad-main", "grad-night"]) {
+        const incoming = syncedFromStorage.liveByChannel[chId];
+        const prev = liveByChannel[chId];
+        if (incoming && (!prev || prev.id !== incoming.id || prev.endsAt !== incoming.endsAt)) {
+          liveByChannel[chId] = { ...incoming, channel: chId };
+          if (state.isLiveStream && state.activeChannelId === chId && state.activeSlotId !== incoming.id) {
+            applyChannelSlot(chId, incoming, true);
+          }
+        }
+      }
+    }
+    if (Array.isArray(syncedFromStorage?.history) && syncedFromStorage.history.length) {
+      TRACKS = syncedFromStorage.history;
+    }
+    advanceLocalSlotsIfNeeded(forceApplyActiveChannel ? state.activeChannelId : null);
+    savePersistedLiveSync({ liveByChannel, history: TRACKS });
+    if (state.page === "home" || state.page === "history" || state.page === "new" || state.page === "podcasts" || state.page === "admin") {
+      renderPage();
+    }
+    return;
+  }
 
   if (state.isLiveStream && state.activeChannelId && state.isPlaying && forceApplyActiveChannel) {
     const activeSlot = liveByChannel[state.activeChannelId];
@@ -1547,6 +1601,7 @@ async function adminSkipChannel(channelId) {
 
   liveByChannel[channelId] = nextSlot;
   recordTrackInHistory(nextSlot);
+  savePersistedLiveSync({ liveByChannel, history: TRACKS });
 
   // If user is on another page or channel wasn't active yet, activate this channel and play with jingle
   state.activeChannelId = channelId;
@@ -2096,9 +2151,15 @@ async function selectChannel(id) {
   state.isPlaying = true;
   streamRetries = 0;
 
-  const slot = createSlotForChannel(id, getSyncedNowMs());
+  // Sync first if backend is alive, then join the CURRENT live slot at its real elapsed position
+  if (!HAS_BACKEND) {
+    advanceLocalSlotsIfNeeded(null);
+  }
+  const slot = liveByChannel[id] || createSlotForChannel(id, getSyncedNowMs());
   liveByChannel[id] = slot;
   recordTrackInHistory(slot);
+  savePersistedLiveSync({ liveByChannel, history: TRACKS });
+
   state.activeSlotId = slot.id;
   const chLabel = id === "grad-night" ? "ГРАДЪ NIGHT" : "ГРАДЪ FM";
   state.currentTrack = {
@@ -2107,7 +2168,7 @@ async function selectChannel(id) {
     artist: `${slot.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
   };
 
-  playOneJingleThenTrack(slot);
+  startMainTrack(slot, true);
   renderPage();
 
   if (HAS_BACKEND) {
@@ -2196,6 +2257,30 @@ audio.addEventListener("ended", () => {
   } else if (!state.isLiveStream && state.isPlaying) {
     state.isPlaying = false;
     updatePlayerUI();
+  }
+});
+
+window.addEventListener("storage", (e) => {
+  if (e.key === LIVE_SYNC_STORAGE_KEY && e.newValue) {
+    try {
+      const parsed = JSON.parse(e.newValue);
+      if (parsed?.liveByChannel) {
+        for (const chId of ["grad-main", "grad-night"]) {
+          const incoming = parsed.liveByChannel[chId];
+          const prev = liveByChannel[chId];
+          if (incoming && (!prev || prev.id !== incoming.id)) {
+            liveByChannel[chId] = { ...incoming, channel: chId };
+            if (state.isLiveStream && state.activeChannelId === chId && state.activeSlotId !== incoming.id) {
+              applyChannelSlot(chId, incoming, true);
+            }
+          }
+        }
+      }
+      if (Array.isArray(parsed?.history) && parsed.history.length) {
+        TRACKS = parsed.history;
+      }
+      renderPage();
+    } catch (_) {}
   }
 });
 
