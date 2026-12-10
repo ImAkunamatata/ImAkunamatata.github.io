@@ -1,0 +1,14 @@
+{
+  "name": "grad-fm-backend",
+  "version": "1.0.0",
+  "description": "Backend for ГРАДЪ FM: auto playlist, endless broadcast log, 1h CRINGE CLUB builder, search",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "music-metadata": "^11.5.0"
+  }
+}

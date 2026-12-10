@@ -1,0 +1,2173 @@
+{
+  "channel": "grad-main",
+  "lastTickAt": 1796849286391,
+  "history": [
+    {
+      "id": "slot-grad-night-1796850800108-f99q",
+      "time": "23:13",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "На кольце",
+      "artist": "Платина",
+      "durationSec": 175,
+      "totalSlotDurationSec": 183,
+      "startedAt": 1796850800108,
+      "trackStartedAt": 1796850808108,
+      "endsAt": 1796850983108,
+      "isNew": false,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle3.mp3",
+        "index": 3,
+        "file": "Grad_Jingle3.mp3",
+        "title": "Джингл 3",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle3.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796850656392-yz42",
+      "time": "23:10",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Нон стоп",
+      "artist": "ПОШЛАЯ МОЛЛИ",
+      "durationSec": 214,
+      "totalSlotDurationSec": 222,
+      "startedAt": 1796850656392,
+      "trackStartedAt": 1796850664392,
+      "endsAt": 1796850878392,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/POSHLAYA_MOLLI_-_Non_stop_63069033.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle4.mp3",
+        "index": 4,
+        "file": "Grad_Jingle4.mp3",
+        "title": "Джингл 4",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle4.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796850632106-rikt",
+      "time": "23:10",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "VIP",
+      "artist": "Kai Angel / 9mice",
+      "durationSec": 159,
+      "totalSlotDurationSec": 167,
+      "startedAt": 1796850632106,
+      "trackStartedAt": 1796850640106,
+      "endsAt": 1796850799106,
+      "isNew": false,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle4.mp3",
+        "index": 4,
+        "file": "Grad_Jingle4.mp3",
+        "title": "Джингл 4",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle4.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796850456111-rewq",
+      "time": "23:07",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "HELLCAT",
+      "artist": "Kai Angel / 9mice",
+      "durationSec": 167,
+      "totalSlotDurationSec": 175,
+      "startedAt": 1796850456111,
+      "trackStartedAt": 1796850464111,
+      "endsAt": 1796850631111,
+      "isNew": false,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle3.mp3",
+        "index": 3,
+        "file": "Grad_Jingle3.mp3",
+        "title": "Джингл 3",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle3.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796850322089-zd0c",
+      "time": "23:05",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Malo 2.0",
+      "artist": "ЕГОР КРИД",
+      "durationSec": 326,
+      "totalSlotDurationSec": 334,
+      "startedAt": 1796850322089,
+      "trackStartedAt": 1796850330089,
+      "endsAt": 1796850656089,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/Malo%202.0%20-%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20OG%20Buda%2C%20Toxi%24%2C%20%D0%9C%D1%8D%D0%B9%D0%B1%D0%B8%20%D0%91%D1%8D%D0%B9%D0%B1%D0%B8%2C%20Baby%20Cute%2C%20%D0%94%D0%BE%D1%80%D0%B0%2C%20madk1d%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle5.mp3",
+        "index": 5,
+        "file": "Grad_Jingle5.mp3",
+        "title": "Джингл 5",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle5.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796850322025-0dw4",
+      "time": "23:05",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Jealous",
+      "artist": "9MICE",
+      "durationSec": 186,
+      "totalSlotDurationSec": 194,
+      "startedAt": 1796850322025,
+      "trackStartedAt": 1796850330025,
+      "endsAt": 1796850516025,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle2.mp3",
+        "index": 2,
+        "file": "Grad_Jingle2.mp3",
+        "title": "Джингл 2",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle2.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796850302089-o9nw",
+      "time": "23:05",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Так по***",
+      "artist": "madk1d",
+      "durationSec": 144,
+      "totalSlotDurationSec": 152,
+      "startedAt": 1796850302089,
+      "trackStartedAt": 1796850310089,
+      "endsAt": 1796850454089,
+      "isNew": true,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle2.mp3",
+        "index": 2,
+        "file": "Grad_Jingle2.mp3",
+        "title": "Джингл 2",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle2.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796850202852-o4es",
+      "time": "23:03",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "GTA VI (lmusic.kz)",
+      "artist": "BIG BABY TAPE",
+      "durationSec": 111,
+      "totalSlotDurationSec": 119,
+      "startedAt": 1796850202852,
+      "trackStartedAt": 1796850210852,
+      "endsAt": 1796850321852,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/GTA%20VI%20-%20Big%20Baby%20Tape.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle5.mp3",
+        "index": 5,
+        "file": "Grad_Jingle5.mp3",
+        "title": "Джингл 5",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle5.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796850141532-gp27",
+      "time": "23:02",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Ты че обиделась",
+      "artist": "madk1d",
+      "durationSec": 151,
+      "totalSlotDurationSec": 159,
+      "startedAt": 1796850141532,
+      "trackStartedAt": 1796850149532,
+      "endsAt": 1796850300532,
+      "isNew": true,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle4.mp3",
+        "index": 4,
+        "file": "Grad_Jingle4.mp3",
+        "title": "Джингл 4",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle4.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796850062550-e4fv",
+      "time": "23:01",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Юра, Юра",
+      "artist": "CUPSIZE",
+      "durationSec": 132,
+      "totalSlotDurationSec": 140,
+      "startedAt": 1796850062550,
+      "trackStartedAt": 1796850070550,
+      "endsAt": 1796850202550,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D0%AE%D1%80%D0%B0%2C%20%D0%AE%D1%80%D0%B0%20-%20CUPSIZE.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle3.mp3",
+        "index": 3,
+        "file": "Grad_Jingle3.mp3",
+        "title": "Джингл 3",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle3.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796849984064-hn6i",
+      "time": "22:59",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "2017",
+      "artist": "madk1d",
+      "durationSec": 148,
+      "totalSlotDurationSec": 156,
+      "startedAt": 1796849984064,
+      "trackStartedAt": 1796849992064,
+      "endsAt": 1796850140064,
+      "isNew": true,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle3.mp3",
+        "index": 3,
+        "file": "Grad_Jingle3.mp3",
+        "title": "Джингл 3",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle3.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796849916399-r8dn",
+      "time": "22:58",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "цена",
+      "artist": "MADK1D, ПАРАНОЙЯ",
+      "durationSec": 138,
+      "totalSlotDurationSec": 146,
+      "startedAt": 1796849916399,
+      "trackStartedAt": 1796849924399,
+      "endsAt": 1796850062399,
+      "isNew": false,
+      "skipped": true,
+      "url": "/media/day/%D1%86%D0%B5%D0%BD%D0%B0%20-%20madk1d%2C%20%D0%BF%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D0%B9%D1%8F.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle1.mp3",
+        "index": 1,
+        "file": "Grad_Jingle1.mp3",
+        "title": "Джингл 1",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle1.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796849835735-teje",
+      "time": "22:57",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ты любишь танцевать",
+      "artist": "CUPSIZE",
+      "durationSec": 146,
+      "totalSlotDurationSec": 154,
+      "startedAt": 1796849835735,
+      "trackStartedAt": 1796849843735,
+      "endsAt": 1796849989735,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D1%82%D1%8B%20%D0%BB%D1%8E%D0%B1%D0%B8%D1%88%D1%8C%20%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D1%82%D1%8C%20-%20CUPSIZE.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle4.mp3",
+        "index": 4,
+        "file": "Grad_Jingle4.mp3",
+        "title": "Джингл 4",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle4.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796849797949-7fer",
+      "time": "22:56",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "poster boy",
+      "artist": "2hollis",
+      "durationSec": 178,
+      "totalSlotDurationSec": 186,
+      "startedAt": 1796849797949,
+      "trackStartedAt": 1796849805949,
+      "endsAt": 1796849983949,
+      "isNew": true,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle2.mp3",
+        "index": 2,
+        "file": "Grad_Jingle2.mp3",
+        "title": "Джингл 2",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle2.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796849719555-yad0",
+      "time": "22:55",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "так по",
+      "artist": "MADK1D",
+      "durationSec": 108,
+      "totalSlotDurationSec": 116,
+      "startedAt": 1796849719555,
+      "trackStartedAt": 1796849727555,
+      "endsAt": 1796849835555,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D1%82%D0%B0%D0%BA%20%D0%BF%D0%BE%20-%20madk1d.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle3.mp3",
+        "index": 3,
+        "file": "Grad_Jingle3.mp3",
+        "title": "Джингл 3",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle3.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796849627238-hbys",
+      "time": "22:53",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "jeans",
+      "artist": "2hollis",
+      "durationSec": 162,
+      "totalSlotDurationSec": 170,
+      "startedAt": 1796849627238,
+      "trackStartedAt": 1796849635238,
+      "endsAt": 1796849797238,
+      "isNew": true,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle1.mp3",
+        "index": 1,
+        "file": "Grad_Jingle1.mp3",
+        "title": "Джингл 1",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle1.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796849593046-cknn",
+      "time": "22:53",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Скажи Мне Кто Ты",
+      "artist": "XXXMANERA",
+      "durationSec": 118,
+      "totalSlotDurationSec": 126,
+      "startedAt": 1796849593046,
+      "trackStartedAt": 1796849601046,
+      "endsAt": 1796849719046,
+      "isNew": false,
+      "skipped": true,
+      "url": "/media/day/%D0%A1%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%9C%D0%BD%D0%B5%20%D0%9A%D1%82%D0%BE%20%D0%A2%D1%8B%20-%20xxxmanera.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle1.mp3",
+        "index": 1,
+        "file": "Grad_Jingle1.mp3",
+        "title": "Джингл 1",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle1.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796849457072-ipw7",
+      "time": "22:50",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Сделать Это",
+      "artist": "SCALLY MILANO, 163ONMYNECK",
+      "durationSec": 161,
+      "totalSlotDurationSec": 169,
+      "startedAt": 1796849457072,
+      "trackStartedAt": 1796849465072,
+      "endsAt": 1796849626072,
+      "isNew": false,
+      "skipped": true,
+      "url": "/media/day/%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%AD%D1%82%D0%BE%20-%20Scally%20Milano%2C%20163ONMYNECK.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle2.mp3",
+        "index": 2,
+        "file": "Grad_Jingle2.mp3",
+        "title": "Джингл 2",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle2.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-night-1796849457044-qm5j",
+      "time": "22:50",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "jeans",
+      "artist": "2hollis",
+      "durationSec": 162,
+      "totalSlotDurationSec": 170,
+      "startedAt": 1796849457044,
+      "trackStartedAt": 1796849465044,
+      "endsAt": 1796849627044,
+      "isNew": true,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle4.mp3",
+        "index": 4,
+        "file": "Grad_Jingle4.mp3",
+        "title": "Джингл 4",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle4.mp3"
+      }
+    },
+    {
+      "id": "slot-grad-main-1796849457044-uqsx",
+      "time": "22:50",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "GTA VI (lmusic.kz)",
+      "artist": "BIG BABY TAPE",
+      "durationSec": 111,
+      "totalSlotDurationSec": 119,
+      "startedAt": 1796849457044,
+      "trackStartedAt": 1796849465044,
+      "endsAt": 1796849576044,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/GTA%20VI%20-%20Big%20Baby%20Tape.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle5.mp3",
+        "index": 5,
+        "file": "Grad_Jingle5.mp3",
+        "title": "Джингл 5",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle5.mp3"
+      }
+    },
+    {
+      "id": "trk-1796849286391-6ep7",
+      "time": "22:48",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Сделать Это",
+      "artist": "SCALLY MILANO, 163ONMYNECK",
+      "durationSec": 161,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%AD%D1%82%D0%BE%20-%20Scally%20Milano%2C%20163ONMYNECK%20(1).mp3"
+    },
+    {
+      "id": "trk-1796849241374-j2ni",
+      "time": "22:47",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "распять",
+      "artist": "GREYROCK, TEWIQ, MADK1D",
+      "durationSec": 120,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D1%80%D0%B0%D1%81%D0%BF%D1%8F%D1%82%D1%8C%20-%20greyrock%2C%20tewiq%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796849196378-z96l",
+      "time": "22:46",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ЗНАК",
+      "artist": "TOXI$, ДОРА",
+      "durationSec": 216,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D0%97%D0%9D%D0%90%D0%9A%20-%20Toxi%24%2C%20%D0%94%D0%BE%D1%80%D0%B0.mp3"
+    },
+    {
+      "id": "trk-1796849151367-7d7t",
+      "time": "22:45",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ДИНАСТИЯ",
+      "artist": "VILLIAN, MADK1D",
+      "durationSec": 150,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D0%94%D0%98%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%AF%20-%20VILLIAN%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796849106372-pgjn",
+      "time": "22:45",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Втюрилась [Livemusic.kz]",
+      "artist": "ДОРА",
+      "durationSec": 124,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/%D0%92%D1%82%D1%8E%D1%80%D0%B8%D0%BB%D0%B0%D1%81%D1%8C%20-%20%D0%B4%D0%BE%D1%80%D0%B0.mp3"
+    },
+    {
+      "id": "trk-1796849061350-cfin",
+      "time": "22:44",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Нон стоп",
+      "artist": "ПОШЛАЯ МОЛЛИ",
+      "durationSec": 214,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/POSHLAYA_MOLLI_-_Non_stop_63069033.mp3"
+    },
+    {
+      "id": "trk-1796849016339-6gx3",
+      "time": "22:43",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Malo 2.0",
+      "artist": "ЕГОР КРИД",
+      "durationSec": 326,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/Malo%202.0%20-%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20OG%20Buda%2C%20Toxi%24%2C%20%D0%9C%D1%8D%D0%B9%D0%B1%D0%B8%20%D0%91%D1%8D%D0%B9%D0%B1%D0%B8%2C%20Baby%20Cute%2C%20%D0%94%D0%BE%D1%80%D0%B0%2C%20madk1d%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86.mp3"
+    },
+    {
+      "id": "trk-1796848991810-8ncb",
+      "time": "22:43",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Jealous",
+      "artist": "9MICE",
+      "durationSec": 186,
+      "isNew": false,
+      "skipped": true,
+      "url": "/media/day/Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848971333-142h",
+      "time": "22:42",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "GTA VI (lmusic.kz)",
+      "artist": "BIG BABY TAPE",
+      "durationSec": 111,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/GTA%20VI%20-%20Big%20Baby%20Tape.mp3"
+    },
+    {
+      "id": "trk-1796848903045-62pb",
+      "time": "22:41",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Юра, Юра",
+      "artist": "CUPSIZE",
+      "durationSec": 132,
+      "isNew": false,
+      "url": "/media/day/%D0%AE%D1%80%D0%B0%2C%20%D0%AE%D1%80%D0%B0%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796848858037-v4e5",
+      "time": "22:40",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Malo 2.0",
+      "artist": "ЕГОР КРИД",
+      "durationSec": 326,
+      "isNew": false,
+      "url": "/media/day/Malo%202.0%20-%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20OG%20Buda%2C%20Toxi%24%2C%20%D0%9C%D1%8D%D0%B9%D0%B1%D0%B8%20%D0%91%D1%8D%D0%B9%D0%B1%D0%B8%2C%20Baby%20Cute%2C%20%D0%94%D0%BE%D1%80%D0%B0%2C%20madk1d%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86.mp3"
+    },
+    {
+      "id": "trk-1796848813023-g5df",
+      "time": "22:40",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "распять",
+      "artist": "GREYROCK, TEWIQ, MADK1D",
+      "durationSec": 120,
+      "isNew": false,
+      "url": "/media/day/%D1%80%D0%B0%D1%81%D0%BF%D1%8F%D1%82%D1%8C%20-%20greyrock%2C%20tewiq%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848768011-mgln",
+      "time": "22:39",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Скажи Мне Кто Ты",
+      "artist": "XXXMANERA",
+      "durationSec": 118,
+      "isNew": false,
+      "url": "/media/day/%D0%A1%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%9C%D0%BD%D0%B5%20%D0%9A%D1%82%D0%BE%20%D0%A2%D1%8B%20-%20xxxmanera.mp3"
+    },
+    {
+      "id": "trk-1796848722999-dbn2",
+      "time": "22:38",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ты любишь танцевать",
+      "artist": "CUPSIZE",
+      "durationSec": 146,
+      "isNew": false,
+      "url": "/media/day/%D1%82%D1%8B%20%D0%BB%D1%8E%D0%B1%D0%B8%D1%88%D1%8C%20%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D1%82%D1%8C%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796848699305-e0d9",
+      "time": "22:38",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ЗНАК",
+      "artist": "TOXI$, ДОРА",
+      "durationSec": 216,
+      "isNew": false,
+      "url": "/media/day/%D0%97%D0%9D%D0%90%D0%9A%20-%20Toxi%24%2C%20%D0%94%D0%BE%D1%80%D0%B0.mp3"
+    },
+    {
+      "id": "trk-1796848677993-3xiw",
+      "time": "22:37",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Сделать Это",
+      "artist": "SCALLY MILANO, 163ONMYNECK",
+      "durationSec": 161,
+      "isNew": false,
+      "url": "/media/day/%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%AD%D1%82%D0%BE%20-%20Scally%20Milano%2C%20163ONMYNECK.mp3"
+    },
+    {
+      "id": "trk-1796848632991-6q36",
+      "time": "22:37",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Jealous",
+      "artist": "9MICE",
+      "durationSec": 186,
+      "isNew": false,
+      "url": "/media/day/Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848587983-raoz",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Втюрилась [Livemusic.kz]",
+      "artist": "ДОРА",
+      "durationSec": 124,
+      "isNew": false,
+      "url": "/media/day/%D0%92%D1%82%D1%8E%D1%80%D0%B8%D0%BB%D0%B0%D1%81%D1%8C%20-%20%D0%B4%D0%BE%D1%80%D0%B0.mp3"
+    },
+    {
+      "id": "trk-1796848573884-mej5",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "распять",
+      "artist": "GREYROCK, TEWIQ, MADK1D",
+      "durationSec": 120,
+      "isNew": false,
+      "url": "/media/day/%D1%80%D0%B0%D1%81%D0%BF%D1%8F%D1%82%D1%8C%20-%20greyrock%2C%20tewiq%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848573684-v5oe",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "poster boy",
+      "artist": "2hollis",
+      "durationSec": 178,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848572999-zgxc",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ты любишь танцевать",
+      "artist": "CUPSIZE",
+      "durationSec": 146,
+      "isNew": false,
+      "url": "/media/day/%D1%82%D1%8B%20%D0%BB%D1%8E%D0%B1%D0%B8%D1%88%D1%8C%20%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D1%82%D1%8C%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796848572658-27k1",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Ночной рейс",
+      "artist": "nkeeei",
+      "durationSec": 165,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848571829-7kwk",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Скажи Мне Кто Ты",
+      "artist": "XXXMANERA",
+      "durationSec": 118,
+      "isNew": false,
+      "url": "/media/day/%D0%A1%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%9C%D0%BD%D0%B5%20%D0%9A%D1%82%D0%BE%20%D0%A2%D1%8B%20-%20xxxmanera.mp3"
+    },
+    {
+      "id": "trk-1796848571604-s6z8",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Так по***",
+      "artist": "madk1d",
+      "durationSec": 144,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848570932-9nq2",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Jealous",
+      "artist": "9MICE",
+      "durationSec": 186,
+      "isNew": false,
+      "url": "/media/day/Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848570736-fj56",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "HELLCAT",
+      "artist": "Kai Angel / 9mice",
+      "durationSec": 167,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848570099-dv7p",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Нон стоп",
+      "artist": "ПОШЛАЯ МОЛЛИ",
+      "durationSec": 214,
+      "isNew": false,
+      "url": "/media/day/POSHLAYA_MOLLI_-_Non_stop_63069033.mp3"
+    },
+    {
+      "id": "trk-1796848569894-tw2b",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Ты че обиделась",
+      "artist": "madk1d",
+      "durationSec": 151,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848569149-8wah",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Юра, Юра",
+      "artist": "CUPSIZE",
+      "durationSec": 132,
+      "isNew": false,
+      "url": "/media/day/%D0%AE%D1%80%D0%B0%2C%20%D0%AE%D1%80%D0%B0%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796848568949-w8ra",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "jeans",
+      "artist": "2hollis",
+      "durationSec": 162,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848568403-vfkh",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ДИНАСТИЯ",
+      "artist": "VILLIAN, MADK1D",
+      "durationSec": 150,
+      "isNew": false,
+      "url": "/media/day/%D0%94%D0%98%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%AF%20-%20VILLIAN%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848568170-opq5",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Холодный вайб",
+      "artist": "тёмный принц",
+      "durationSec": 161,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848567652-d5r5",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Втюрилась [Livemusic.kz]",
+      "artist": "ДОРА",
+      "durationSec": 124,
+      "isNew": false,
+      "url": "/media/day/%D0%92%D1%82%D1%8E%D1%80%D0%B8%D0%BB%D0%B0%D1%81%D1%8C%20-%20%D0%B4%D0%BE%D1%80%D0%B0.mp3"
+    },
+    {
+      "id": "trk-1796848567448-8prh",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Так по***",
+      "artist": "madk1d",
+      "durationSec": 144,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848566891-89uw",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "так по",
+      "artist": "MADK1D",
+      "durationSec": 108,
+      "isNew": false,
+      "url": "/media/day/%D1%82%D0%B0%D0%BA%20%D0%BF%D0%BE%20-%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848566652-icjn",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "poster boy",
+      "artist": "2hollis",
+      "durationSec": 178,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848565820-kukf",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Юра, Юра",
+      "artist": "CUPSIZE",
+      "durationSec": 132,
+      "isNew": false,
+      "url": "/media/day/%D0%AE%D1%80%D0%B0%2C%20%D0%AE%D1%80%D0%B0%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796848565437-q2op",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Ты че обиделась",
+      "artist": "madk1d",
+      "durationSec": 151,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848564957-wrv0",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ДИНАСТИЯ",
+      "artist": "VILLIAN, MADK1D",
+      "durationSec": 150,
+      "isNew": false,
+      "url": "/media/day/%D0%94%D0%98%D0%9D%D0%90%D0%A1%D0%A2%D0%98%D0%AF%20-%20VILLIAN%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848564342-s92u",
+      "time": "22:36",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Холодный вайб",
+      "artist": "тёмный принц",
+      "durationSec": 161,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848559214-j0fn",
+      "time": "22:35",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "распять",
+      "artist": "GREYROCK, TEWIQ, MADK1D",
+      "durationSec": 120,
+      "isNew": false,
+      "url": "/media/day/%D1%80%D0%B0%D1%81%D0%BF%D1%8F%D1%82%D1%8C%20-%20greyrock%2C%20tewiq%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848542971-4trr",
+      "time": "22:35",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Malo 2.0",
+      "artist": "ЕГОР КРИД",
+      "durationSec": 326,
+      "isNew": false,
+      "url": "/media/day/Malo%202.0%20-%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20OG%20Buda%2C%20Toxi%24%2C%20%D0%9C%D1%8D%D0%B9%D0%B1%D0%B8%20%D0%91%D1%8D%D0%B9%D0%B1%D0%B8%2C%20Baby%20Cute%2C%20%D0%94%D0%BE%D1%80%D0%B0%2C%20madk1d%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86.mp3"
+    },
+    {
+      "id": "trk-1796848497955-xlpy",
+      "time": "22:34",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "так по",
+      "artist": "MADK1D",
+      "durationSec": 108,
+      "isNew": false,
+      "url": "/media/day/%D1%82%D0%B0%D0%BA%20%D0%BF%D0%BE%20-%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848452947-tsmw",
+      "time": "22:34",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Сделать Это",
+      "artist": "SCALLY MILANO, 163ONMYNECK",
+      "durationSec": 161,
+      "isNew": false,
+      "url": "/media/day/%D0%A1%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%AD%D1%82%D0%BE%20-%20Scally%20Milano%2C%20163ONMYNECK.mp3"
+    },
+    {
+      "id": "trk-1796848407947-2ys3",
+      "time": "22:33",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Скажи Мне Кто Ты",
+      "artist": "XXXMANERA",
+      "durationSec": 118,
+      "isNew": false,
+      "url": "/media/day/%D0%A1%D0%BA%D0%B0%D0%B6%D0%B8%20%D0%9C%D0%BD%D0%B5%20%D0%9A%D1%82%D0%BE%20%D0%A2%D1%8B%20-%20xxxmanera.mp3"
+    },
+    {
+      "id": "trk-1796848362936-h2wz",
+      "time": "22:32",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ЗНАК",
+      "artist": "TOXI$, ДОРА",
+      "durationSec": 216,
+      "isNew": false,
+      "url": "/media/day/%D0%97%D0%9D%D0%90%D0%9A%20-%20Toxi%24%2C%20%D0%94%D0%BE%D1%80%D0%B0.mp3"
+    },
+    {
+      "id": "trk-1796848317936-e8h3",
+      "time": "22:31",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ты любишь танцевать",
+      "artist": "CUPSIZE",
+      "durationSec": 146,
+      "isNew": false,
+      "url": "/media/day/%D1%82%D1%8B%20%D0%BB%D1%8E%D0%B1%D0%B8%D1%88%D1%8C%20%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D1%82%D1%8C%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796848315106-dt91",
+      "time": "22:31",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Jealous",
+      "artist": "9MICE",
+      "durationSec": 186,
+      "isNew": false,
+      "url": "/media/day/Jealous%20-%209mice%2C%20%D0%95%D0%93%D0%9E%D0%A0%20%D0%9A%D0%A0%D0%98%D0%94%2C%20%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D1%86%2C%20madk1d.mp3"
+    },
+    {
+      "id": "trk-1796848296028-byva",
+      "time": "22:31",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "VIP",
+      "artist": "Kai Angel / 9mice",
+      "durationSec": 159,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796848288021-vcme",
+      "time": "22:31",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Юра, Юра",
+      "artist": "CUPSIZE",
+      "durationSec": 132,
+      "isNew": false,
+      "url": "/media/day/%D0%AE%D1%80%D0%B0%2C%20%D0%AE%D1%80%D0%B0%20-%20CUPSIZE.mp3"
+    },
+    {
+      "id": "trk-1796847922423-g4x2",
+      "time": "22:25",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Понос",
+      "artist": "Lida",
+      "durationSec": 142,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847880748-0ke7",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Нон-стоп",
+      "artist": "Пошлая Молли",
+      "durationSec": 168,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847877417-t7n1",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Manera Vibe",
+      "artist": "xxxmanera",
+      "durationSec": 147,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847874924-bsq0",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Тёмный принц и пират",
+      "artist": "Серега Пират",
+      "durationSec": 156,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847870045-bf62",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Холодный вайб",
+      "artist": "тёмный принц",
+      "durationSec": 161,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847869693-31fx",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ЗНАК",
+      "artist": "Toxi$ / Дора",
+      "durationSec": 162,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847869101-jtj4",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "Ночной рейс",
+      "artist": "nkeeei",
+      "durationSec": 165,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847868349-3zi4",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Любимая песня твоей сестры",
+      "artist": "Пошлая Молли",
+      "durationSec": 171,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847867397-l9w9",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "MALO 2.0",
+      "artist": "Егор Крид / OG Buda / Toxi$ / Мэйби Бэйби / Baby Cute / Дора / madk1d / тёмный принц",
+      "durationSec": 198,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847866436-knhg",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "jeans",
+      "artist": "2hollis",
+      "durationSec": 162,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847866036-t9dm",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ДИНАСТИЯ",
+      "artist": "VILLIAN / madk1d",
+      "durationSec": 164,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847865204-p99t",
+      "time": "22:24",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "2017",
+      "artist": "madk1d",
+      "durationSec": 148,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847832407-4ip7",
+      "time": "22:23",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Jealous / Зависть",
+      "artist": "9mice / Егор Крид / тёмный принц / madk1d",
+      "durationSec": 182,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "trk-1796847803213-m05y",
+      "time": "22:23",
+      "hour": "22:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Снова один",
+      "artist": "Voskresenskii",
+      "durationSec": 163,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-1",
+      "time": "21:25",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Я не верю в чудеса",
+      "artist": "Bushido Zho",
+      "durationSec": 166,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-2",
+      "time": "21:27",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "GTA VI",
+      "artist": "Big Baby Tape",
+      "durationSec": 111,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "init-3",
+      "time": "21:29",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Hurt 2B Human",
+      "artist": "Toxi$",
+      "durationSec": 149,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-4",
+      "time": "21:31",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "MALO 2.0",
+      "artist": "Егор Крид / OG Buda / Toxi$ / Мэйби Бэйби / Baby Cute / Дора / madk1d / тёмный принц",
+      "durationSec": 198,
+      "isNew": true,
+      "url": ""
+    },
+    {
+      "id": "init-5",
+      "time": "21:33",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Понос",
+      "artist": "Lida",
+      "durationSec": 142,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-6",
+      "time": "21:35",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Нон-стоп",
+      "artist": "Пошлая Молли",
+      "durationSec": 168,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-7",
+      "time": "21:37",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Любимая песня твоей сестры",
+      "artist": "Пошлая Молли",
+      "durationSec": 171,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-8",
+      "time": "21:39",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Втюрилась",
+      "artist": "Дора",
+      "durationSec": 154,
+      "isNew": false,
+      "url": ""
+    },
+    {
+      "id": "init-9",
+      "time": "21:41",
+      "hour": "21:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "ЗНАК",
+      "artist": "Toxi$ / Дора",
+      "durationSec": 162,
+      "isNew": true,
+      "url": ""
+    }
+  ],
+  "podcasts": [
+    {
+      "id": "ep-cc-1796848321851",
+      "title": "#003 (09-12-2026) • 1Ч",
+      "duration": "60:00",
+      "durationSec": 3600,
+      "url": "/broadcasts/cringe-club-1796848320417.mp3",
+      "segments": [
+        {
+          "type": "track",
+          "start": "00:00",
+          "title": "GTA VI (lmusic.kz)",
+          "artist": "BIG BABY TAPE",
+          "durationSec": 111
+        },
+        {
+          "type": "track",
+          "start": "01:51",
+          "title": "Jealous",
+          "artist": "9MICE",
+          "durationSec": 186
+        },
+        {
+          "type": "track",
+          "start": "04:57",
+          "title": "Malo 2.0",
+          "artist": "ЕГОР КРИД",
+          "durationSec": 326
+        },
+        {
+          "type": "host",
+          "start": "10:23",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "10:38",
+          "title": "Втюрилась [Livemusic.kz]",
+          "artist": "ДОРА",
+          "durationSec": 124
+        },
+        {
+          "type": "track",
+          "start": "12:42",
+          "title": "ДИНАСТИЯ",
+          "artist": "VILLIAN, MADK1D",
+          "durationSec": 150
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "15:12",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "15:27",
+          "title": "распять",
+          "artist": "GREYROCK, TEWIQ, MADK1D",
+          "durationSec": 120
+        },
+        {
+          "type": "track",
+          "start": "17:27",
+          "title": "Сделать Это",
+          "artist": "SCALLY MILANO, 163ONMYNECK",
+          "durationSec": 161
+        },
+        {
+          "type": "host",
+          "start": "20:08",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "20:23",
+          "title": "Скажи Мне Кто Ты",
+          "artist": "XXXMANERA",
+          "durationSec": 118
+        },
+        {
+          "type": "track",
+          "start": "22:21",
+          "title": "так по",
+          "artist": "MADK1D",
+          "durationSec": 108
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "24:09",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "24:24",
+          "title": "цена",
+          "artist": "MADK1D, ПАРАНОЙЯ",
+          "durationSec": 138
+        },
+        {
+          "type": "track",
+          "start": "26:42",
+          "title": "Юра, Юра",
+          "artist": "CUPSIZE",
+          "durationSec": 132
+        },
+        {
+          "type": "host",
+          "start": "28:54",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "29:09",
+          "title": "poster boy",
+          "artist": "2hollis",
+          "durationSec": 178
+        },
+        {
+          "type": "track",
+          "start": "32:07",
+          "title": "2017",
+          "artist": "madk1d",
+          "durationSec": 148
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "34:35",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "34:50",
+          "title": "Так по***",
+          "artist": "madk1d",
+          "durationSec": 144
+        },
+        {
+          "type": "track",
+          "start": "37:14",
+          "title": "HELLCAT",
+          "artist": "Kai Angel / 9mice",
+          "durationSec": 167
+        },
+        {
+          "type": "host",
+          "start": "40:01",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "40:16",
+          "title": "На кольце",
+          "artist": "Платина",
+          "durationSec": 175
+        },
+        {
+          "type": "track",
+          "start": "43:11",
+          "title": "Холодный вайб",
+          "artist": "тёмный принц",
+          "durationSec": 161
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "45:52",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "46:07",
+          "title": "GTA VI (lmusic.kz)",
+          "artist": "BIG BABY TAPE",
+          "durationSec": 111
+        },
+        {
+          "type": "track",
+          "start": "47:58",
+          "title": "Jealous",
+          "artist": "9MICE",
+          "durationSec": 186
+        },
+        {
+          "type": "host",
+          "start": "51:04",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "51:19",
+          "title": "Нон стоп",
+          "artist": "ПОШЛАЯ МОЛЛИ",
+          "durationSec": 214
+        },
+        {
+          "type": "track",
+          "start": "54:53",
+          "title": "Втюрилась [Livemusic.kz]",
+          "artist": "ДОРА",
+          "durationSec": 124
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "56:57",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "57:12",
+          "title": "ЗНАК",
+          "artist": "TOXI$, ДОРА",
+          "durationSec": 168
+        }
+      ],
+      "tracklist": "00:00 GTA VI (lmusic.kz) • 01:51 Jealous • 04:57 Malo 2.0 • 10:23 Реплика ведущего • 10:38 Втюрилась [Livemusic.kz] • 12:42 ДИНАСТИЯ • 15:12 Внештатные новости / Реклама • 15:27 распять • 17:27 Сделать Это • 20:08 Реплика ведущего • 20:23 Скажи Мне Кто Ты • 22:21 так по • 24:09 Внештатные новости / Реклама • 24:24 цена • 26:42 Юра, Юра • 28:54 Реплика ведущего • 29:09 poster boy • 32:07 2017 • 34:35 Внештатные новости / Реклама • 34:50 Так по*** • 37:14 HELLCAT • 40:01 Реплика ведущего • 40:16 На кольце • 43:11 Холодный вайб • 45:52 Внештатные новости / Реклама • 46:07 GTA VI (lmusic.kz) • 47:58 Jealous • 51:04 Реплика ведущего • 51:19 Нон стоп • 54:53 Втюрилась [Livemusic.kz] • 56:57 Внештатные новости / Реклама • 57:12 ЗНАК"
+    },
+    {
+      "id": "ep-cc-1796847814942",
+      "title": "#002 (09-12-2026) • 1Ч",
+      "duration": "60:00",
+      "durationSec": 3600,
+      "url": "",
+      "segments": [
+        {
+          "type": "track",
+          "start": "00:00",
+          "title": "ЗНАК",
+          "artist": "Toxi$ / Дора",
+          "durationSec": 162
+        },
+        {
+          "type": "track",
+          "start": "02:42",
+          "title": "Втюрилась",
+          "artist": "Дора",
+          "durationSec": 154
+        },
+        {
+          "type": "track",
+          "start": "05:16",
+          "title": "Любимая песня твоей сестры",
+          "artist": "Пошлая Молли",
+          "durationSec": 171
+        },
+        {
+          "type": "host",
+          "start": "08:07",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "08:22",
+          "title": "Понос",
+          "artist": "Lida",
+          "durationSec": 142
+        },
+        {
+          "type": "track",
+          "start": "10:44",
+          "title": "MALO 2.0",
+          "artist": "Егор Крид / OG Buda / Toxi$ / Мэйби Бэйби / Baby Cute / Дора / madk1d / тёмный принц",
+          "durationSec": 198
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "14:02",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "14:17",
+          "title": "GTA VI",
+          "artist": "Big Baby Tape",
+          "durationSec": 111
+        },
+        {
+          "type": "track",
+          "start": "16:08",
+          "title": "Я не верю в чудеса",
+          "artist": "Bushido Zho",
+          "durationSec": 166
+        },
+        {
+          "type": "host",
+          "start": "18:54",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "19:09",
+          "title": "Трафик",
+          "artist": "163ONMYNECK",
+          "durationSec": 146
+        },
+        {
+          "type": "track",
+          "start": "21:35",
+          "title": "Бэнгер",
+          "artist": "uglystephan",
+          "durationSec": 138
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "23:53",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "24:08",
+          "title": "Тёмный принц и пират",
+          "artist": "Серега Пират",
+          "durationSec": 156
+        },
+        {
+          "type": "track",
+          "start": "26:44",
+          "title": "Снова один",
+          "artist": "Voskresenskii",
+          "durationSec": 163
+        },
+        {
+          "type": "host",
+          "start": "29:27",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "29:42",
+          "title": "ДИНАСТИЯ",
+          "artist": "VILLIAN / madk1d",
+          "durationSec": 164
+        },
+        {
+          "type": "track",
+          "start": "32:26",
+          "title": "Jealous / Зависть",
+          "artist": "9mice / Егор Крид / тёмный принц / madk1d",
+          "durationSec": 182
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "35:28",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "35:43",
+          "title": "Была, не была",
+          "artist": "Jakone / Kiliana",
+          "durationSec": 173
+        },
+        {
+          "type": "track",
+          "start": "38:36",
+          "title": "jeans",
+          "artist": "2hollis",
+          "durationSec": 162
+        },
+        {
+          "type": "host",
+          "start": "41:18",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "41:33",
+          "title": "2017",
+          "artist": "madk1d",
+          "durationSec": 148
+        },
+        {
+          "type": "track",
+          "start": "44:01",
+          "title": "Ты че обиделась",
+          "artist": "madk1d",
+          "durationSec": 151
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "46:32",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "46:47",
+          "title": "HELLCAT",
+          "artist": "Kai Angel / 9mice",
+          "durationSec": 167
+        },
+        {
+          "type": "track",
+          "start": "49:34",
+          "title": "VIP",
+          "artist": "Kai Angel / 9mice",
+          "durationSec": 159
+        },
+        {
+          "type": "host",
+          "start": "52:13",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "52:28",
+          "title": "Холодный вайб",
+          "artist": "тёмный принц",
+          "durationSec": 161
+        },
+        {
+          "type": "track",
+          "start": "55:09",
+          "title": "Ночной рейс",
+          "artist": "nkeeei",
+          "durationSec": 165
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "57:54",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "58:09",
+          "title": "Втюрилась",
+          "artist": "Дора",
+          "durationSec": 111
+        }
+      ],
+      "tracklist": "00:00 ЗНАК • 02:42 Втюрилась • 05:16 Любимая песня твоей сестры • 08:07 Реплика ведущего • 08:22 Понос • 10:44 MALO 2.0 • 14:02 Внештатные новости / Реклама • 14:17 GTA VI • 16:08 Я не верю в чудеса • 18:54 Реплика ведущего • 19:09 Трафик • 21:35 Бэнгер • 23:53 Внештатные новости / Реклама • 24:08 Тёмный принц и пират • 26:44 Снова один • 29:27 Реплика ведущего • 29:42 ДИНАСТИЯ • 32:26 Jealous / Зависть • 35:28 Внештатные новости / Реклама • 35:43 Была, не была • 38:36 jeans • 41:18 Реплика ведущего • 41:33 2017 • 44:01 Ты че обиделась • 46:32 Внештатные новости / Реклама • 46:47 HELLCAT • 49:34 VIP • 52:13 Реплика ведущего • 52:28 Холодный вайб • 55:09 Ночной рейс • 57:54 Внештатные новости / Реклама • 58:09 Втюрилась"
+    },
+    {
+      "id": "ep-cc-1796847787402",
+      "title": "#001 (09-12-2026) • 1Ч",
+      "duration": "60:00",
+      "durationSec": 3600,
+      "url": "",
+      "segments": [
+        {
+          "type": "track",
+          "start": "00:00",
+          "title": "ЗНАК",
+          "artist": "Toxi$ / Дора",
+          "durationSec": 162
+        },
+        {
+          "type": "track",
+          "start": "02:42",
+          "title": "Втюрилась",
+          "artist": "Дора",
+          "durationSec": 154
+        },
+        {
+          "type": "track",
+          "start": "05:16",
+          "title": "Любимая песня твоей сестры",
+          "artist": "Пошлая Молли",
+          "durationSec": 171
+        },
+        {
+          "type": "host",
+          "start": "08:07",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "08:22",
+          "title": "Понос",
+          "artist": "Lida",
+          "durationSec": 142
+        },
+        {
+          "type": "track",
+          "start": "10:44",
+          "title": "MALO 2.0",
+          "artist": "Егор Крид / OG Buda / Toxi$ / Мэйби Бэйби / Baby Cute / Дора / madk1d / тёмный принц",
+          "durationSec": 198
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "14:02",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "14:17",
+          "title": "GTA VI",
+          "artist": "Big Baby Tape",
+          "durationSec": 111
+        },
+        {
+          "type": "track",
+          "start": "16:08",
+          "title": "Я не верю в чудеса",
+          "artist": "Bushido Zho",
+          "durationSec": 166
+        },
+        {
+          "type": "host",
+          "start": "18:54",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "19:09",
+          "title": "Трафик",
+          "artist": "163ONMYNECK",
+          "durationSec": 146
+        },
+        {
+          "type": "track",
+          "start": "21:35",
+          "title": "Бэнгер",
+          "artist": "uglystephan",
+          "durationSec": 138
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "23:53",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "24:08",
+          "title": "Тёмный принц и пират",
+          "artist": "Серега Пират",
+          "durationSec": 156
+        },
+        {
+          "type": "track",
+          "start": "26:44",
+          "title": "Снова один",
+          "artist": "Voskresenskii",
+          "durationSec": 163
+        },
+        {
+          "type": "host",
+          "start": "29:27",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "29:42",
+          "title": "ДИНАСТИЯ",
+          "artist": "VILLIAN / madk1d",
+          "durationSec": 164
+        },
+        {
+          "type": "track",
+          "start": "32:26",
+          "title": "Jealous / Зависть",
+          "artist": "9mice / Егор Крид / тёмный принц / madk1d",
+          "durationSec": 182
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "35:28",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "35:43",
+          "title": "Была, не была",
+          "artist": "Jakone / Kiliana",
+          "durationSec": 173
+        },
+        {
+          "type": "track",
+          "start": "38:36",
+          "title": "jeans",
+          "artist": "2hollis",
+          "durationSec": 162
+        },
+        {
+          "type": "host",
+          "start": "41:18",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "41:33",
+          "title": "2017",
+          "artist": "madk1d",
+          "durationSec": 148
+        },
+        {
+          "type": "track",
+          "start": "44:01",
+          "title": "Ты че обиделась",
+          "artist": "madk1d",
+          "durationSec": 151
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "46:32",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "46:47",
+          "title": "HELLCAT",
+          "artist": "Kai Angel / 9mice",
+          "durationSec": 167
+        },
+        {
+          "type": "track",
+          "start": "49:34",
+          "title": "VIP",
+          "artist": "Kai Angel / 9mice",
+          "durationSec": 159
+        },
+        {
+          "type": "host",
+          "start": "52:13",
+          "title": "Реплика ведущего",
+          "artist": "Ведущий в студии ГРАДЪ FM: добро пожаловать в CRINGE CLUB, сейчас будет максимально неловко.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "52:28",
+          "title": "Холодный вайб",
+          "artist": "тёмный принц",
+          "durationSec": 161
+        },
+        {
+          "type": "track",
+          "start": "55:09",
+          "title": "Ночной рейс",
+          "artist": "nkeeei",
+          "durationSec": 165
+        },
+        {
+          "type": "offbeat_ad",
+          "start": "57:54",
+          "title": "Внештатные новости / Реклама",
+          "artist": "Внештатные новости: в Граде зафиксирован аномальный рост кринжа в комментариях. Держим ситуацию на контроле.",
+          "durationSec": 15
+        },
+        {
+          "type": "track",
+          "start": "58:09",
+          "title": "Втюрилась",
+          "artist": "Дора",
+          "durationSec": 111
+        }
+      ],
+      "tracklist": "00:00 ЗНАК • 02:42 Втюрилась • 05:16 Любимая песня твоей сестры • 08:07 Реплика ведущего • 08:22 Понос • 10:44 MALO 2.0 • 14:02 Внештатные новости / Реклама • 14:17 GTA VI • 16:08 Я не верю в чудеса • 18:54 Реплика ведущего • 19:09 Трафик • 21:35 Бэнгер • 23:53 Внештатные новости / Реклама • 24:08 Тёмный принц и пират • 26:44 Снова один • 29:27 Реплика ведущего • 29:42 ДИНАСТИЯ • 32:26 Jealous / Зависть • 35:28 Внештатные новости / Реклама • 35:43 Была, не была • 38:36 jeans • 41:18 Реплика ведущего • 41:33 2017 • 44:01 Ты че обиделась • 46:32 Внештатные новости / Реклама • 46:47 HELLCAT • 49:34 VIP • 52:13 Реплика ведущего • 52:28 Холодный вайб • 55:09 Ночной рейс • 57:54 Внештатные новости / Реклама • 58:09 Втюрилась"
+    }
+  ],
+  "cursors": {
+    "grad-main": 4,
+    "grad-night": 8
+  },
+  "liveByChannel": {
+    "grad-main": {
+      "id": "slot-grad-main-1796850656392-yz42",
+      "time": "23:10",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-main",
+      "title": "Нон стоп",
+      "artist": "ПОШЛАЯ МОЛЛИ",
+      "durationSec": 214,
+      "totalSlotDurationSec": 222,
+      "startedAt": 1796850656392,
+      "trackStartedAt": 1796850664392,
+      "endsAt": 1796850878392,
+      "isNew": false,
+      "skipped": false,
+      "url": "/media/day/POSHLAYA_MOLLI_-_Non_stop_63069033.mp3",
+      "jingle": {
+        "id": "jingles:Grad_Jingle4.mp3",
+        "index": 4,
+        "file": "Grad_Jingle4.mp3",
+        "title": "Джингл 4",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle4.mp3"
+      }
+    },
+    "grad-night": {
+      "id": "slot-grad-night-1796850800108-f99q",
+      "time": "23:13",
+      "hour": "23:00",
+      "day": "today",
+      "channel": "grad-night",
+      "title": "На кольце",
+      "artist": "Платина",
+      "durationSec": 175,
+      "totalSlotDurationSec": 183,
+      "startedAt": 1796850800108,
+      "trackStartedAt": 1796850808108,
+      "endsAt": 1796850983108,
+      "isNew": false,
+      "skipped": false,
+      "url": "",
+      "jingle": {
+        "id": "jingles:Grad_Jingle3.mp3",
+        "index": 3,
+        "file": "Grad_Jingle3.mp3",
+        "title": "Джингл 3",
+        "artist": "ГРАДЪ FM",
+        "durationSec": 8,
+        "url": "/media/jingles/Grad_Jingle3.mp3"
+      }
+    }
+  }
+}
