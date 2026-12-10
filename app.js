@@ -1264,27 +1264,27 @@ function startMainTrack(track, resumeFromLiveOffset = false) {
   const rawStream = track?.streamUrl || track?.url || "";
   const fullUrl = resolveMediaUrl(rawStream);
   const isLiveEndpoint = fullUrl.includes("/api/stream");
-  const targetVol = getTargetVolume();
+  const targetVol = getTargetVolume() || 0.7;
   const offsetSec = (!HAS_BACKEND && resumeFromLiveOffset && state.isLiveStream)
     ? computeLiveOffsetSec(track)
     : 0;
 
   if (fullUrl) {
-    audio.volume = 0.05;
+    audio.pause();
+    audio.volume = targetVol;
     audio.src = isLiveEndpoint ? `${fullUrl}${fullUrl.includes("?") ? "&" : "?"}t=${Date.now()}` : fullUrl;
+    audio.load();
     if (offsetSec > 0) {
       seekToOffsetWhenReady(audio, offsetSec);
     }
-    audio.play()
-      .then(() => {
+    const p = audio.play();
+    if (p && typeof p.then === "function") {
+      p.then(() => {
         if (offsetSec > 0) {
           seekToOffsetWhenReady(audio, offsetSec);
         }
-        fadeAudioTo(audio, targetVol, CROSSFADE_MS);
-      })
-      .catch(() => {
-        audio.volume = targetVol;
-      });
+      }).catch(() => {});
+    }
   } else {
     audio.pause();
   }
@@ -1322,19 +1322,18 @@ function playOneJingleThenTrack(track) {
     }
   };
 
-  jingleAudio.volume = 0.05;
+  jingleAudio.volume = targetVol || 0.7;
   jingleAudio.src = jingleUrl;
   jingleAudio.onended = finishJingle;
   jingleAudio.onerror = finishJingle;
-  jingleFallbackTimer = setTimeout(finishJingle, 5500);
+  jingleFallbackTimer = setTimeout(finishJingle, 4500);
 
-  jingleAudio.play()
-    .then(() => {
-      fadeAudioTo(jingleAudio, targetVol, 350);
-    })
-    .catch(() => {
+  const playPromise = jingleAudio.play();
+  if (playPromise && typeof playPromise.catch === "function") {
+    playPromise.catch(() => {
       finishJingle();
     });
+  }
 }
 
 function applyChannelSlot(channelId, slot, playJingleBetweenTracks = false) {
@@ -1533,23 +1532,37 @@ async function adminSkipChannel(channelId) {
     } catch (_) {}
   }
 
-  const nextSlot = createSlotForChannel(channelId, getSyncedNowMs());
+  const prevSlot = liveByChannel[channelId];
+  let nextSlot = createSlotForChannel(channelId, getSyncedNowMs());
+  const pool = getPoolForChannel(channelId);
+  if (prevSlot && pool.length > 1 && nextSlot.url === prevSlot.url) {
+    for (let attempt = 0; attempt < 6; attempt++) {
+      const candidate = createSlotForChannel(channelId, getSyncedNowMs());
+      if (candidate.url !== prevSlot.url) {
+        nextSlot = candidate;
+        break;
+      }
+    }
+  }
+
   liveByChannel[channelId] = nextSlot;
   recordTrackInHistory(nextSlot);
 
-  if (state.isLiveStream && state.activeChannelId === channelId && state.isPlaying) {
-    state.activeSlotId = nextSlot.id;
-    const chLabel = channelId === "grad-night" ? "ГРАДЪ NIGHT" : "ГРАДЪ FM";
-    state.currentTrack = {
-      ...nextSlot,
-      artist: `${nextSlot.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
-    };
-    fadeAudioTo(audio, 0, 400, () => {
-      if (state.isPlaying && state.isLiveStream && state.activeChannelId === channelId) {
-        playOneJingleThenTrack(nextSlot);
-      }
-    });
-  }
+  // If user is on another page or channel wasn't active yet, activate this channel and play with jingle
+  state.activeChannelId = channelId;
+  state.isLiveStream = true;
+  state.isPlaying = true;
+  state.activeSlotId = nextSlot.id;
+  const chLabel = channelId === "grad-night" ? "ГРАДЪ NIGHT" : "ГРАДЪ FM";
+  state.currentTrack = {
+    ...nextSlot,
+    channel: channelId,
+    artist: `${nextSlot.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
+  };
+
+  stopFade();
+  audio.pause();
+  playOneJingleThenTrack(nextSlot);
   renderPage();
 }
 
@@ -2083,7 +2096,9 @@ async function selectChannel(id) {
   state.isPlaying = true;
   streamRetries = 0;
 
-  const slot = liveByChannel[id] || createSlotForChannel(id, getSyncedNowMs());
+  const slot = createSlotForChannel(id, getSyncedNowMs());
+  liveByChannel[id] = slot;
+  recordTrackInHistory(slot);
   state.activeSlotId = slot.id;
   const chLabel = id === "grad-night" ? "ГРАДЪ NIGHT" : "ГРАДЪ FM";
   state.currentTrack = {
@@ -2092,7 +2107,7 @@ async function selectChannel(id) {
     artist: `${slot.artist.replace(/ • (ГРАДЪ NIGHT|ГРАДЪ FM)$/, "")} • ${chLabel}`
   };
 
-  startMainTrack(slot, true);
+  playOneJingleThenTrack(slot);
   renderPage();
 
   if (HAS_BACKEND) {
